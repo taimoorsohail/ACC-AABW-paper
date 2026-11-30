@@ -25,7 +25,7 @@ label as calendar years 2000–2049.
 
 The raw model output used in this analysis is too large to host publicly.
 The post-processed data needed by both notebooks (about 0.6 GB) are archived on
-Zenodo together with a snapshot of this repository: [10.5281/zenodo.24671375](https://doi.org/10.5281/zenodo.24671375).
+Zenodo together with a snapshot of this repository: [10.5281/zenodo.24671374](https://doi.org/10.5281/zenodo.24671374) (all versions).
 
 To run the notebooks, download the data files into `data/` in the root of this repository:
 
