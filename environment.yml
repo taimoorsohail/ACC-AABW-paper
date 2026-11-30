@@ -1,0 +1,14 @@
+# Python environment for the notebooks. The figures were made with the
+# ACCESS-NRI analysis3-26.10 conda environment.
+name: acc-aabw-paper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.4.6
+  - xarray=2026.1.0
+  - netcdf4=1.7.2
+  - dask=2026.1.2
+  - matplotlib=3.10.9
+  - cartopy=0.26.0
+  - jupyterlab
